@@ -30,7 +30,8 @@ Peptide-centric platform linking peptide evidence to <b>taxonomy</b> and <b>func
 
 ### 🦠 [MetaUmbra](https://github.com/byemaxx/MetaUmbra) — genome-level presence inference from metaproteomic peptides
 Peptide-centric framework for identifying statistically supported microbial genomes from metaproteomic peptides.  
-[Repo](https://github.com/byemaxx/MetaUmbra) · [Docs](https://github.com/byemaxx/MetaUmbra/blob/main/docs/usage.md)
+[Repo](https://github.com/byemaxx/MetaUmbra) · [Docs](https://github.com/byemaxx/MetaUmbra/blob/main/docs/usage.md)  
+<i>Molecular & Cellular Proteomics</i> (2026). DOI: 10.1016/j.mcpro.2026.101714  
 
 ### 🌳 [MetaTree](https://github.com/byemaxx/MetaTree) — topology-consistent heat-tree comparison
 Browser-based platform for aligned visualization and comparison of hierarchical profiles on a shared reference topology.  
